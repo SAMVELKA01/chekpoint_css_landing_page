@@ -1,0 +1,148 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "poppins", sans-serif;
+  background: #f8f9fa;
+}
+
+/*  NAVBAR  */
+.header {
+  background: #1d3557;
+  padding-bottom: 50px;
+  color: white;
+}
+
+.navbar-custom {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #e63946;
+}
+
+/* HERO  */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn-custom {
+  background: #e63946;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+  border: none;
+}
+
+.btn-custom:hover {
+  background: #d62828;
+}
+
+/*  PRODUITS  */
+.products-section {
+  padding: 50px 0;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  height: 220px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/*  FOOTER */
+.footer {
+  background: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* MEDIA QUERIES */
+
+/* Tablettes */
+@media screen and (max-width: 768px) {
+  .menu {
+    display: none; /* on cache le menu pour mobile sans JS */
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
+
+/* Mobiles */
+@media screen and (max-width: 480px) {
+  .navbar-custom {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 40px 10px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+}
